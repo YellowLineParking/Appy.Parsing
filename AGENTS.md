@@ -30,8 +30,8 @@ dotnet test src/Appy.Parsing.slnx --filter "FullyQualifiedName~CalculatorTest"
 
 | Path | Purpose |
 |------|---------|
-| `src/Appy.Parsing/` | The library (`net10.0;net8.0`): `Builder/`, `Lexers/`, `Parsers/` |
-| `src/Appy.Parsing.Tests/` | xUnit v3 tests (`net10.0;net8.0`, one run per library TFM) |
+| `src/Appy.Parsing/` | The library (`net10.0`): `Builder/`, `Lexers/`, `Parsers/` |
+| `src/Appy.Parsing.Tests/` | xUnit v3 tests (`net10.0`) |
 | `src/Directory.Build.props` | Shared build settings, package metadata |
 | `src/Directory.Build.targets` | MinVer and package validation settings |
 | `src/Directory.Packages.props` | Package versions |
@@ -44,7 +44,7 @@ dotnet test src/Appy.Parsing.slnx --filter "FullyQualifiedName~CalculatorTest"
 
 - [MinVer](https://github.com/adamralph/minver) derives the version from git tags
   (`MAJOR.MINOR.PATCH`, no `v` prefix). Untagged commits get a `-preview.0.N` suffix.
-- The MinVer minimum major.minor (`2.0`) is set in both `src/Directory.Build.targets` and
+- The MinVer minimum major.minor (`3.0`) is set in both `src/Directory.Build.targets` and
   `build.cake`; keep them in sync.
 - Pack runs package validation against the last release: `PackageValidationBaselineVersion` in
   `src/Directory.Build.targets`, suppressions, when needed, in a `CompatibilitySuppressions.xml` next to the project.

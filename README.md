@@ -28,7 +28,9 @@ It also has a number of Builders that allow you to easily define a grammar and b
 
 ## Supported frameworks
 
-Appy.Parsing targets `net10.0` and `net8.0`.
+Appy.Parsing targets `net10.0`.
+
+Version 3.0 drops `net8.0`. Projects on `net8.0` can stay on [2.0.0](https://www.nuget.org/packages/Appy.Parsing/2.0.0).
 
 Version 2.0 drops `net6.0` and `netstandard2.0`, so it no longer runs on .NET Framework. Projects on those frameworks can stay on [1.1.0](https://www.nuget.org/packages/Appy.Parsing/1.1.0).
 
