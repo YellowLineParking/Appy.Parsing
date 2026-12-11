@@ -34,7 +34,7 @@ Each task is one commit. The `!` marks the breaking change.
   the API guard still bites: a temporarily removed public member fails pack with CP0002 (not committed);
   `dotnet build -c Release -warnaserror` 0 warnings; 14 tests pass on net10.0; the `.nupkg` holds
   `lib/net10.0` only and is named `3.0.0-preview.0.N`.
-- [ ] 2. `ci: install the .NET 10 SDK only`: remove `dotnet-version: 8.0.x` from the three
+- [x] 2. `ci: install the .NET 10 SDK only`: remove `dotnet-version: 8.0.x` from the three
   `setup-dotnet` steps (`ci.yaml` x2, `publish.yaml`) and drop "+ .NET 8 for tests" from their names.
   Test: no `8.0` left in `.github/`; PR checks green on Linux, Windows and macOS.
 - [ ] 3. `docs: document net10.0 only`: README "Supported frameworks" (net10.0 only; net8.0 stays on
