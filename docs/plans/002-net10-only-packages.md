@@ -52,6 +52,7 @@ Each task is one commit. The `!` marks the breaking change.
 - [ ] Nothing is published or tagged from a local machine.
 - [ ] Done when: merged, a maintainer tags `3.0.0`, publish is green, nuget.org lists 3.0.0 for
   net10.0. After the release, move the baseline to 3.0.0 and delete the suppression file.
+- [x] Release follow-up: README badge reads the latest version from nuget.org, baseline 3.0.0, suppression file deleted.
 
 ## Key Files
 
