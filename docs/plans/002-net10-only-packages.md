@@ -17,7 +17,8 @@ on [2.0.0](https://www.nuget.org/packages/Appy.Parsing/2.0.0), the last version 
 | Release 3.0.0 | Dropping a TFM breaks `net8.0` users: a SemVer major. MinVer minimum major.minor goes to `3.0`, so the preview on merge reads `3.0.0-preview.0.N`. | 2.1.0: undersells the break. |
 | Package validation stays on baseline 2.0.0, PKV006 suppressed for `net8.0` only | 2.0.0 ships `lib/net10.0`, so ApiCompat still compares the net10.0 API against it. | Drop the baseline: a public API removal could ship silently. |
 | CI installs the SDK from `global.json` only | 8.0.x only served the net8.0 test run. | None. |
-| No CHANGELOG file | The repo keeps release notes on GitHub releases; the README states the supported frameworks. | Add a CHANGELOG: new convention for one entry. |
+| Breaking change noted in the README only (decided 2026-12-11) | The README states the supported frameworks; the release notes go on the GitHub release. | Add a CHANGELOG: new convention for one entry. |
+| A maintainer tags `3.0.0` after merge (decided 2026-12-11) | Publishing runs from the tag; the PR lists it as a post-merge step. | Tag from the branch: would release unreviewed code. |
 
 ## Tasks
 
