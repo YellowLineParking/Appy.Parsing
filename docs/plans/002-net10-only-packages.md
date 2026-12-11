@@ -1,6 +1,6 @@
 # net10.0 Only
 
-- **Status:** In progress
+- **Status:** Complete
 - **Branch:** `chore/net10-only`
 
 ## Summary
@@ -37,7 +37,7 @@ Each task is one commit. The `!` marks the breaking change.
 - [x] 2. `ci: install the .NET 10 SDK only`: remove `dotnet-version: 8.0.x` from the three
   `setup-dotnet` steps (`ci.yaml` x2, `publish.yaml`) and drop "+ .NET 8 for tests" from their names.
   Test: no `8.0` left in `.github/`; PR checks green on Linux, Windows and macOS.
-- [ ] 3. `docs: document net10.0 only`: README "Supported frameworks" (net10.0 only; net8.0 stays on
+- [x] 3. `docs: document net10.0 only`: README "Supported frameworks" (net10.0 only; net8.0 stays on
   2.0.0, .NET Framework/net6.0 on 1.1.0); AGENTS.md structure table TFMs and MinVer minimum `3.0`;
   this plan's status. The README badge moves to 3.0.0 after the release, as a `docs(readme)` commit.
 
