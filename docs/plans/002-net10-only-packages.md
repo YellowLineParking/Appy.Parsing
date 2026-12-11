@@ -1,6 +1,6 @@
 # net10.0 Only
 
-- **Status:** Planned
+- **Status:** In progress
 - **Branch:** `chore/net10-only`
 
 ## Summary
@@ -24,7 +24,7 @@ on [2.0.0](https://www.nuget.org/packages/Appy.Parsing/2.0.0), the last version 
 
 Each task is one commit. The `!` marks the breaking change.
 
-- [ ] 1. `feat!: target net10.0 only`: `src/Appy.Parsing/Appy.Parsing.csproj` and
+- [x] 1. `feat!: target net10.0 only`: `src/Appy.Parsing/Appy.Parsing.csproj` and
   `src/Appy.Parsing.Tests/Appy.Parsing.Tests.csproj` `<TargetFrameworks>net10.0;net8.0</TargetFrameworks>`
   to `<TargetFramework>net10.0</TargetFramework>`; `PackageTags` drops `NET8`; MinVer minimum `3.0` in
   `src/Directory.Build.targets` and `build.cake`; add `src/Appy.Parsing/CompatibilitySuppressions.xml`
