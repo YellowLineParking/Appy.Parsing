@@ -42,4 +42,4 @@ expressions skip the regex pass.
 | Plan | Status | Summary |
 |------|--------|---------|
 | [001 .NET 10 Migration](plans/001-net10-migration.md) | Complete | Target net10.0 and net8.0; align build and CI |
-| [002 net10.0 Only](plans/002-net10-only-packages.md) | Planned | Drop net8.0; release 3.0.0 |
+| [002 net10.0 Only](plans/002-net10-only-packages.md) | Complete | Drop net8.0; release 3.0.0 |
